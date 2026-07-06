@@ -1,0 +1,6 @@
+{
+  "name": "Weather & Travel Advisor",
+  "description": "A clean, modern weather forecasting website with 7-day forecasts and practical travel and packing advice powered by Open-Meteo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
